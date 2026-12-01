@@ -12,6 +12,7 @@ hero:
 
 ## Latest Research Posts <a id="posts-anchor"></a>
 
+* [2026 12 01 Comprehensive Guide To Cloud Architecture](/posts/2026-12-01_comprehensive-guide-to-cloud-architecture)
 * [2026 11 30 Comprehensive Guide To Cloud Architecture](/posts/2026-11-30_comprehensive-guide-to-cloud-architecture)
 * [2026 11 29 Comprehensive Guide To Aiml](/posts/2026-11-29_comprehensive-guide-to-aiml)
 * [2026 11 28 Comprehensive Guide To Cloud Architecture](/posts/2026-11-28_comprehensive-guide-to-cloud-architecture)
