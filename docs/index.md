@@ -12,6 +12,7 @@ hero:
 
 ## Latest Research Posts <a id="posts-anchor"></a>
 
+* [2026 12 14 Comprehensive Guide To Data Science](/posts/2026-12-14_comprehensive-guide-to-data-science)
 * [2026 12 13 Comprehensive Guide To Cloud Architecture](/posts/2026-12-13_comprehensive-guide-to-cloud-architecture)
 * [2026 12 12 Comprehensive Guide To Cloud Architecture](/posts/2026-12-12_comprehensive-guide-to-cloud-architecture)
 * [2026 12 11 Comprehensive Guide To Cloud Architecture](/posts/2026-12-11_comprehensive-guide-to-cloud-architecture)
