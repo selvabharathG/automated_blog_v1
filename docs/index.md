@@ -12,6 +12,7 @@ hero:
 
 ## Latest Research Posts <a id="posts-anchor"></a>
 
+* [2026 12 22 Comprehensive Guide To Devops](/posts/2026-12-22_comprehensive-guide-to-devops)
 * [2026 12 21 Comprehensive Guide To Data Science](/posts/2026-12-21_comprehensive-guide-to-data-science)
 * [2026 12 20 Comprehensive Guide To Aiml](/posts/2026-12-20_comprehensive-guide-to-aiml)
 * [2026 12 19 Comprehensive Guide To Devops](/posts/2026-12-19_comprehensive-guide-to-devops)
