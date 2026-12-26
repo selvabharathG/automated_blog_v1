@@ -12,6 +12,7 @@ hero:
 
 ## Latest Research Posts <a id="posts-anchor"></a>
 
+* [2026 12 26 Comprehensive Guide To Web Development](/posts/2026-12-26_comprehensive-guide-to-web-development)
 * [2026 12 25 Comprehensive Guide To Aiml](/posts/2026-12-25_comprehensive-guide-to-aiml)
 * [2026 12 24 Comprehensive Guide To Aiml](/posts/2026-12-24_comprehensive-guide-to-aiml)
 * [2026 12 23 Comprehensive Guide To Aiml](/posts/2026-12-23_comprehensive-guide-to-aiml)
