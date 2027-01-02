@@ -12,6 +12,7 @@ hero:
 
 ## Latest Research Posts <a id="posts-anchor"></a>
 
+* [2027 01 02 Comprehensive Guide To Devops](/posts/2027-01-02_comprehensive-guide-to-devops)
 * [2027 01 01 Comprehensive Guide To Web Development](/posts/2027-01-01_comprehensive-guide-to-web-development)
 * [2026 12 31 Comprehensive Guide To Web Development](/posts/2026-12-31_comprehensive-guide-to-web-development)
 * [2026 12 30 Comprehensive Guide To Devops](/posts/2026-12-30_comprehensive-guide-to-devops)
